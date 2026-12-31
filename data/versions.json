@@ -1,18 +1,18 @@
 {
  "main": {
-  "versionCode": 11,
-  "versionName": "11.0",
-  "apkUrl": "https://github.com/superdekel/super-dekel-app/releases/download/v11/super-dekel-v11.apk",
-  "fileName": "super-dekel-v11.apk",
-  "landingUrl": "https://github.com/superdekel/super-dekel-app/releases/tag/v11",
-  "notes": "נתונים ועדכונים מ-GitHub, כפתור בדוק עדכון בתפריט"
+  "versionCode": 13,
+  "versionName": "13.0",
+  "apkUrl": "https://github.com/superdekel/super-dekel-app/releases/download/v13/super-dekel-v13.apk",
+  "fileName": "super-dekel-v13.apk",
+  "landingUrl": "https://github.com/superdekel/super-dekel-app/releases/tag/v13",
+  "notes": "עיצוב האפליקציה הראשונה (Mark II), לוגו חדש חד"
  },
  "query": {
-  "versionCode": 7,
-  "versionName": "7.0",
-  "apkUrl": "https://github.com/superdekel/super-dekel-app/releases/download/query-v7/super-dekel-query-v7.apk",
-  "fileName": "super-dekel-query-v7.apk",
-  "landingUrl": "https://github.com/superdekel/super-dekel-app/releases/tag/query-v7",
-  "notes": "נתונים ועדכונים מ-GitHub, כפתור בדוק עדכון בתפריט"
+  "versionCode": 9,
+  "versionName": "9.0",
+  "apkUrl": "https://github.com/superdekel/super-dekel-app/releases/download/query-v9/super-dekel-query-v9.apk",
+  "fileName": "super-dekel-query-v9.apk",
+  "landingUrl": "https://github.com/superdekel/super-dekel-app/releases/tag/query-v9",
+  "notes": "עיצוב האפליקציה הראשונה (Mark II), לוגו חדש חד"
  }
 }
