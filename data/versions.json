@@ -1,0 +1,18 @@
+{
+ "main": {
+  "versionCode": 11,
+  "versionName": "11.0",
+  "apkUrl": "https://github.com/superdekel/super-dekel-app/releases/download/v11/super-dekel-v11.apk",
+  "fileName": "super-dekel-v11.apk",
+  "landingUrl": "https://github.com/superdekel/super-dekel-app/releases/tag/v11",
+  "notes": "נתונים ועדכונים מ-GitHub, כפתור בדוק עדכון בתפריט"
+ },
+ "query": {
+  "versionCode": 7,
+  "versionName": "7.0",
+  "apkUrl": "https://github.com/superdekel/super-dekel-app/releases/download/query-v7/super-dekel-query-v7.apk",
+  "fileName": "super-dekel-query-v7.apk",
+  "landingUrl": "https://github.com/superdekel/super-dekel-app/releases/tag/query-v7",
+  "notes": "נתונים ועדכונים מ-GitHub, כפתור בדוק עדכון בתפריט"
+ }
+}
