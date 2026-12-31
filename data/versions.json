@@ -1,18 +1,18 @@
 {
   "main": {
-    "versionCode": 18,
-    "versionName": "18.0",
-    "apkUrl": "https://github.com/superdekel/super-dekel-app/releases/download/v18/super-dekel-v18.apk",
-    "fileName": "super-dekel-v18.apk",
-    "landingUrl": "https://github.com/superdekel/super-dekel-app/releases/tag/v18",
+    "versionCode": 19,
+    "versionName": "19.0",
+    "apkUrl": "https://github.com/superdekel/super-dekel-app/releases/download/v19/super-dekel-v19.apk",
+    "fileName": "super-dekel-v19.apk",
+    "landingUrl": "https://github.com/superdekel/super-dekel-app/releases/tag/v19",
     "notes": "חדות מקסימלית: וקטור SVG, לוגו lossless, רקע hi-res"
   },
   "query": {
-    "versionCode": 14,
-    "versionName": "14.0",
-    "apkUrl": "https://github.com/superdekel/super-dekel-app/releases/download/query-v14/super-dekel-query-v14.apk",
-    "fileName": "super-dekel-query-v14.apk",
-    "landingUrl": "https://github.com/superdekel/super-dekel-app/releases/tag/query-v14",
+    "versionCode": 15,
+    "versionName": "15.0",
+    "apkUrl": "https://github.com/superdekel/super-dekel-app/releases/download/query-v15/super-dekel-query-v15.apk",
+    "fileName": "super-dekel-query-v15.apk",
+    "landingUrl": "https://github.com/superdekel/super-dekel-app/releases/tag/query-v15",
     "notes": "חדות מקסימלית: וקטור SVG, לוגו lossless, רקע hi-res"
   }
 }
