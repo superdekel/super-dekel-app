@@ -1,18 +1,18 @@
 {
   "main": {
-    "versionCode": 23,
-    "versionName": "1.4",
-    "apkUrl": "https://github.com/superdekel/super-dekel-app/releases/download/v1.4/super-dekel-1.4.apk",
-    "fileName": "super-dekel-1.4.apk",
-    "landingUrl": "https://github.com/superdekel/super-dekel-app/releases/tag/v1.4",
-    "notes": "גרסה 1.4"
+    "versionCode": 24,
+    "versionName": "1.5",
+    "apkUrl": "https://github.com/superdekel/super-dekel-app/releases/download/v1.5/super-dekel-1.5.apk",
+    "fileName": "super-dekel-1.5.apk",
+    "landingUrl": "https://github.com/superdekel/super-dekel-app/releases/tag/v1.5",
+    "notes": "גרסה 1.5"
   },
   "query": {
-    "versionCode": 19,
-    "versionName": "1.4",
-    "apkUrl": "https://github.com/superdekel/super-dekel-app/releases/download/query-v1.4/super-dekel-query-1.4.apk",
-    "fileName": "super-dekel-query-1.4.apk",
-    "landingUrl": "https://github.com/superdekel/super-dekel-app/releases/tag/query-v1.4",
-    "notes": "גרסה 1.4"
+    "versionCode": 20,
+    "versionName": "1.5",
+    "apkUrl": "https://github.com/superdekel/super-dekel-app/releases/download/query-v1.5/super-dekel-query-1.5.apk",
+    "fileName": "super-dekel-query-1.5.apk",
+    "landingUrl": "https://github.com/superdekel/super-dekel-app/releases/tag/query-v1.5",
+    "notes": "גרסה 1.5"
   }
 }
